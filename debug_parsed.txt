@@ -1,0 +1,5 @@
+{
+    "accion": "login",
+    "usuario": "admin",
+    "clave": "1234"
+}
